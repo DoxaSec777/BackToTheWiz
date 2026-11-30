@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <permission android:name="de.oxa.touchwiz.permission.READ_WEATHER" android:protectionLevel="signature" />
+
+    <!-- „Deinstallieren“ in der Bearbeitungsleiste (ACTION_DELETE, Bestätigung durch das System) -->
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+
+    <!-- Launcher: alle Apps und Widget-Anbieter sehen (wie Launcher3) -->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+
+    <!-- Wetter-Uhr: Open-Meteo (nur die gewählte Stadt wird übertragen) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- „Hintergrund festlegen“ → Sperrbildschirm -->
+    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+
+    <!-- S3-Statusleiste: Netz/WLAN-Zustand, Herunterziehen öffnet die Benachrichtigungen -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.EXPAND_STATUS_BAR" />
+    <!-- S3-Benachrichtigungsfeld: Ruhemodus (DND), Sync, Helligkeit/Drehen (vom Nutzer zu erlauben) -->
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <!-- Hilfs-App de.oxa.touchwiz.toggles (WLAN/Bluetooth schalten); in beiden Apps definiert -->
+    <permission android:name="de.oxa.touchwiz.permission.TOGGLE" android:protectionLevel="signature" />
+    <uses-permission android:name="de.oxa.touchwiz.permission.TOGGLE" />
+    <uses-permission android:name="android.permission.READ_SYNC_SETTINGS" />
+    <uses-permission android:name="android.permission.WRITE_SYNC_SETTINGS" />
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+    <!-- Optional per ADB erteilbar (GPS/Lesemodus direkt schalten); ohne öffnet die Taste die Einstellung -->
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
+
+    <!-- Paketsichtbarkeit (Android 11+): Standard-Apps für Telefon, Kamera, Einstellungen usw. auflösen. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+        </intent>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE" />
+        </intent>
+        <intent>
+            <action android:name="android.settings.SETTINGS" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_CONTACTS" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_MESSAGING" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_BROWSER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_GALLERY" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_MAPS" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_EMAIL" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_MUSIC" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_CALENDAR" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_CALCULATOR" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.APP_FILES" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SHOW_ALARMS" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.WEB_SEARCH" />
+        </intent>
+        <intent>
+            <action android:name="android.speech.action.WEB_SEARCH" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT" />
+            <data android:mimeType="image/*" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:icon="@drawable/ic_launcher_home"
+        android:label="@string/app_name"
+        android:supportsRtl="false"
+        android:theme="@style/Theme.TouchWiz">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:stateNotNeeded="true"
+            android:resizeableActivity="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- Einstellungen des S3-Benachrichtigungsfelds (SecSettings NotificationPanelMenu) -->
+        <activity
+            android:name=".panel.PanelEditActivity"
+            android:exported="false"
+            android:label="Benachrichtigungsfeld"
+            android:taskAffinity="de.oxa.touchwiz.panel"
+            android:theme="@android:style/Theme.Material.NoActionBar" />
+
+        <!-- Systemweite S3-Statusleiste (Bedienungshilfe, vom Nutzer einzuschalten) -->
+        <service
+            android:name=".status.S3StatusOverlayService"
+            android:exported="true"
+            android:label="@string/a11y_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/s3_status_overlay" />
+        </service>
+
+        <!-- Benachrichtigungssymbole links in der S3-Statusleiste (vom Nutzer zu erlauben) -->
+        <service
+            android:name=".status.S3NotificationListener"
+            android:exported="true"
+            android:label="@string/nl_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+        <provider android:name=".widgets.ClockWeatherProvider"
+            android:authorities="de.oxa.touchwiz.launcher.weather"
+            android:exported="true" android:grantUriPermissions="false"
+            android:readPermission="de.oxa.touchwiz.permission.READ_WEATHER" />
+    </application>
+
+</manifest>

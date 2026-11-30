@@ -1,0 +1,1622 @@
+# Galaxy-S3-Assets (GT-I9300, I9300XXUGOL2) für den TouchWiz-Launcher.
+# Verarbeitet von tools/tw-assets. Ausgabe nach launcher/app/src/tw (git-ignoriert,
+# Samsung-Grafiken nur zur privaten Nutzung).
+
+firmware = "../firmware-work"
+out_res = "../launcher/app/src/tw/res"
+out_assets = "../launcher/app/src/tw/assets"
+out_kotlin = "../launcher/app/src/main/java/de/oxa/touchwiz/theme/TwAssets.kt"
+
+# ---------------------------------------------------------------- App-Symbole
+[[icon]]
+key = "phone"
+src = "decoded/SecContacts/res/drawable-sw359dp-xhdpi-v13/ic_launcher_phone.png"
+[[icon]]
+key = "contacts"
+src = "decoded/SecContacts/res/drawable-sw359dp-xhdpi-v13/ic_launcher_contacts.png"
+[[icon]]
+key = "messaging"
+src = "decoded/SecMms/res/mipmap-xhdpi-v4/ic_launcher_smsmms.png"
+[[icon]]
+key = "internet"
+apk = "system/app/SecBrowser.apk"
+entry = "res/mipmap-xhdpi/ic_launcher_browser.png"
+[[icon]]
+key = "camera"
+src = "decoded/SamsungCamera/res/drawable-sw359dp-xhdpi-v13/tw30_icon_camera.png"
+[[icon]]
+key = "gallery"
+apk = "system/app/SecGallery2013.apk"
+entry = "res/mipmap-xhdpi/mainmenu_icon_gallery.png"
+[[icon]]
+key = "clock"
+apk = "system/app/ClockPackage.apk"
+entry = "res/mipmap-xhdpi/ic_launcher_clock.png"
+[[icon]]
+key = "calculator"
+apk = "system/app/SecCalculator2.apk"
+entry = "res/mipmap-xhdpi/ic_launcher_calculator.png"
+[[icon]]
+key = "calendar"
+apk = "system/app/SecCalendar.apk"
+entry = "res/mipmap-xhdpi/ic_launcher_calendar.png"
+[[icon]]
+key = "settings"
+apk = "system/app/SecSettings.apk"
+entry = "res/mipmap-xhdpi/ic_launcher_settings.png"
+[[icon]]
+key = "myfiles"
+apk = "system/app/SecNoteMyFiles.apk"
+entry = "res/mipmap-xhdpi/icon_myfiles.png"
+[[icon]]
+key = "downloads"
+src = "decoded/SecDownloadProviderUi/res/mipmap-sw359dp-xhdpi-v13/ic_launcher_download.png"
+[[icon]]
+key = "email"
+src = "decoded/SecEmail_J/res/drawable-sw359dp-xhdpi-v13/ic_launcher_email.png"
+[[icon]]
+key = "music"
+apk = "system/app/MusicPlayerWT.apk"
+entry = "res/mipmap-xhdpi/homescreen_icon_musicplayer.png"
+[[icon]]
+key = "video"
+src = "decoded/SecVideoList/res/mipmap-xhdpi-v4/video.png"
+[[icon]]
+key = "voicerecorder"
+apk = "system/app/VoiceRecorder.apk"
+entry = "res/mipmap-xhdpi/homescreen_icon_voicerec.png"
+[[icon]]
+key = "fmradio"
+apk = "system/app/FmRadio.apk"
+entry = "res/mipmap-xhdpi/mainmenu_icon_fmradio.png"
+[[icon]]
+key = "svoice"
+apk = "system/app/S-Voice_Android_phone_H.apk"
+entry = "res/mipmap-xhdpi/svoice.png"
+[[icon]]
+key = "maps"
+apk = "system/app/GMS_Maps.apk"
+entry = "res/mipmap-xhdpi/ic_launcher.png"
+[[icon]]
+key = "playstore"
+src = "decoded/Phonesky/res/mipmap-xhdpi-v4/ic_launcher_play_store.png"
+[[icon]]
+key = "google"
+src = "decoded/Velvet/res/mipmap-xhdpi-v4/ic_launcher_google_search.png"
+[[icon]]
+key = "chrome"
+src = "decoded/ChromeWithBrowser/res/mipmap-xhdpi-v4/app_icon.png"
+[[icon]]
+key = "gmail"
+src = "decoded/Gmail2/res/mipmap-xhdpi-v4/ic_launcher_mail.png"
+[[icon]]
+key = "youtube"
+src = "decoded/YouTube/res/mipmap-xhdpi-v4/ic_launcher.png"
+[[icon]]
+key = "hangouts"
+src = "decoded/Hangouts/res/drawable-xhdpi-v4/ic_launcher_babel.png"
+[[icon]]
+key = "drive"
+src = "decoded/Drive/res/drawable-xxhdpi-v4/launcher_drive_icon.png"
+density = "xxhdpi"
+[[icon]]
+key = "samsungapps"
+src = "decoded/SamsungApps_hdpi/res/mipmap-hdpi-v4/icon.png"
+density = "hdpi"
+[[icon]]
+key = "help"
+src = "decoded/HelpHub/res/drawable-sw359dp-xhdpi-v13/help_icon_menu.png"
+[[icon]]
+key = "memo"
+src = "decoded/SMemo/res/drawable-sw359dp-xhdpi-v13/mainmenu_ic_pen_memo.png"
+[[icon]]
+key = "playvideos"
+src = "decoded/Videos/res/mipmap-xhdpi-v4/ic_launcher_videos.png"
+[[icon]]
+key = "playbooks"
+apk = "system/app/Books.apk"
+entry = "res/mipmap-xhdpi-v4/ic_launcher_play_books.png"
+[[icon]]
+key = "playgames"
+apk = "system/app/PlayGames.apk"
+entry = "res/drawable-xhdpi/ic_launcher_play_games.png"
+[[icon]]
+key = "playkiosk"
+apk = "system/app/Magazines.apk"
+entry = "res/mipmap-xhdpi/ic_launcher_newsstand.png"
+[[icon]]
+key = "dropbox"
+apk = "system/app/Dropbox.apk"
+entry = "res/drawable-xhdpi/icon.png"
+[[icon]]
+key = "simtoolkit"
+apk = "system/app/Stk.apk"
+entry = "res/drawable-xhdpi/ic_launcher_sim_toolkit.png"
+[[icon]]
+key = "gplus"
+apk = "system/app/PlusOne.apk"
+entry = "res/mipmap-xhdpi/icon.png"
+
+# ---------------------------------------------------------------- Launcher-Grafiken
+[[drawable]]
+key = "pageindicator"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/pageindicator.9.png"
+[[drawable]]
+key = "icon_home_normal"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/icon_home_normal.png"
+[[drawable]]
+key = "icon_home_dim"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/icon_home_dim.png"
+[[drawable]]
+key = "ic_allapps"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/ic_allapps.png"
+[[drawable]]
+key = "ic_allapps_pressed"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/ic_allapps_pressed.png"
+[[drawable]]
+key = "bottom_bar"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/bottom_bar.png"
+[[drawable]]
+key = "ic_launcher_home"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/ic_launcher_home.png"
+[[drawable]]
+key = "tw_tab_selected_bar_holo"
+src = "decoded/SecLauncher2/res/drawable-sw359dp-xhdpi-v13/tw_tab_selected_bar_holo.9.png"
+[[drawable]]
+key = "tw_tab_unselected_bar_holo"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/tw_tab_unselected_bar_holo.9.png"
+[[drawable]]
+key = "tw_tab_selected_pressed_holo"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/tw_tab_selected_pressed_holo.9.png"
+[[drawable]]
+key = "tw_tab_unselected_pressed_holo"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/tw_tab_unselected_pressed_holo.9.png"
+[[drawable]]
+key = "menu_icon_options"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/menu_icon_options.png"
+[[drawable]]
+key = "toolbar_bg"
+src = "decoded/SecLauncher2/res/drawable-sw359dp-port-xhdpi-v13/toolbar_bg.png"
+[[drawable]]
+key = "toolbar_ic_create_page_normal"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/toolbar_ic_create_page_normal.png"
+[[drawable]]
+key = "toolbar_ic_create_page_focus"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/toolbar_ic_create_page_focus.png"
+[[drawable]]
+key = "toolbar_ic_create_folder_normal"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/toolbar_ic_create_folder_normal.png"
+[[drawable]]
+key = "toolbar_ic_create_folder_focus"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/toolbar_ic_create_folder_focus.png"
+[[drawable]]
+key = "toolbar_ic_delete_normal"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/toolbar_ic_delete_normal.png"
+[[drawable]]
+key = "toolbar_ic_delete_focus"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/toolbar_ic_delete_focus.png"
+[[drawable]]
+key = "toolbar_ic_info_normal"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/toolbar_ic_info_normal.png"
+[[drawable]]
+key = "toolbar_ic_info_focus"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/toolbar_ic_info_focus.png"
+[[drawable]]
+key = "glow_normal_top"
+src = "decoded/SecLauncher2/res/drawable-nodpi-v4/glow_normal_top.9.png"
+[[drawable]]
+key = "glow_delete_top"
+src = "decoded/SecLauncher2/res/drawable-nodpi-v4/glow_delete_top.9.png"
+[[drawable]]
+key = "ic_folder"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/ic_folder.png"
+[[drawable]]
+key = "folder_bg"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/folder_bg.9.png"
+[[drawable]]
+key = "folder_btn_plus"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/folder_btn_plus.png"
+[[drawable]]
+key = "homescreen_quick_view_bg"
+src = "decoded/SecLauncher2/res/drawable-nodpi-v4/homescreen_quick_view_bg.9.png"
+[[drawable]]
+key = "homescreen_quick_view_add"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/homescreen_quick_view_add.png"
+[[drawable]]
+key = "menu_edit_bg_normal"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/menu_edit_bg_normal.png"
+[[drawable]]
+key = "hotseat_icon_delete"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/hotseat_icon_delete.png"
+[[drawable]]
+key = "hotseat_delete_fill"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/hotseat_delete_fill.png"
+
+# ---------------------------------------------------------------- Google-Suchleiste (S3)
+[[drawable]]
+key = "gs_search_frame"
+src = "decoded/GoogleSearchWidget/res/drawable-xhdpi-v4/search_frame.9.png"
+
+[[drawable]]
+key = "gs_hint_google"
+src = "decoded/GoogleSearchWidget/res/drawable-xhdpi-v4/hint_google.png"
+[[drawable]]
+key = "gs_voice"
+src = "decoded/GoogleSearchWidget/res/drawable-xhdpi-v4/ic_home_voice_search_holo.png"
+
+# ---------------------------------------------------------------- S-Duos-Referenz: Download- und Launcher-Menüs
+[[drawable]]
+key = "sd_download"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/downloaded_app_icon.png"
+[[drawable]]
+key = "sd_download_pressed"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/downloaded_app_icon_press.png"
+[[drawable]]
+key = "sd_menu_edit"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/tw_action_bar_icon_edit_holo_dark.png"
+[[drawable]]
+key = "sd_menu_folder"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/tw_action_bar_icon_add_folder_holo_dark.png"
+[[drawable]]
+key = "sd_menu_search"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/tw_action_bar_icon_search_holo_dark.png"
+[[drawable]]
+key = "sd_menu_settings"
+src = "decoded/SecLauncher2/res/drawable-xhdpi-v4/tw_action_bar_icon_setting_holo_dark.png"
+[[drawable]]
+key = "sd_menu_panel"
+src = "decoded/framework-res/res/drawable-sw360dp-xhdpi-v13/tw_menu_hardkey_panel_holo_dark.9.png"
+[[drawable]]
+key = "sd_menu_divider"
+src = "decoded/framework-res/res/drawable-sw360dp-xhdpi-v13/tw_divider_option_popup_holo_dark.9.png"
+[[drawable]]
+key = "sd_dialog_middle"
+src = "decoded/framework-res/res/drawable-sw360dp-xhdpi-v13/tw_dialog_middle_holo_dark.9.png"
+[[drawable]]
+key = "sd_dialog_bottom"
+src = "decoded/framework-res/res/drawable-sw360dp-xhdpi-v13/tw_dialog_bottom_holo_dark.9.png"
+
+# ---------------------------------------------------------------- AccuWeather-Wetteruhr (S3)
+[[drawable]]
+key = "aw_time_0"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_0.png"
+[[drawable]]
+key = "aw_time_1"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_1.png"
+[[drawable]]
+key = "aw_time_2"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_2.png"
+[[drawable]]
+key = "aw_time_3"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_3.png"
+[[drawable]]
+key = "aw_time_4"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_4.png"
+[[drawable]]
+key = "aw_time_5"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_5.png"
+[[drawable]]
+key = "aw_time_6"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_6.png"
+[[drawable]]
+key = "aw_time_7"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_7.png"
+[[drawable]]
+key = "aw_time_8"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_8.png"
+[[drawable]]
+key = "aw_time_9"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_9.png"
+[[drawable]]
+key = "aw_time_dot"
+src = "decoded/AccuweatherWidget/res/drawable-*/time_dot.png"
+[[drawable]]
+key = "aw_refresh"
+src = "decoded/AccuweatherWidget/res/drawable-*/refresh.png"
+[[drawable]]
+key = "aw_sky_default"
+src = "decoded/AccuweatherWidget/res/drawable-*/hero_default_bg.jpg"
+[[drawable]]
+key = "aw_sky_clear_day"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_clear_sunny_day_sky.jpg"
+[[drawable]]
+key = "aw_sky_sunny_day"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_sunny_day_sky.jpg"
+[[drawable]]
+key = "aw_sky_sunny_night"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_sunny_night_sky.jpg"
+[[drawable]]
+key = "aw_sky_cloudy_day"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_cloudy_day_sky.jpg"
+[[drawable]]
+key = "aw_sky_cloudy_night"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_cloudy_night_sky.jpg"
+[[drawable]]
+key = "aw_sky_rain_day"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_rain_day_sky.jpg"
+[[drawable]]
+key = "aw_sky_rain_night"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_rain_night_sky.jpg"
+[[drawable]]
+key = "aw_sky_snow_day"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_snow_day_sky.jpg"
+[[drawable]]
+key = "aw_sky_snow_night"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_snow_night_sky.jpg"
+[[drawable]]
+key = "aw_land_sunny_day"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_sunny_day_land.png"
+[[drawable]]
+key = "aw_land_sunny_night"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_sunny_night_land.png"
+[[drawable]]
+key = "aw_land_cloudy_day"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_cloudy_day_land.png"
+[[drawable]]
+key = "aw_land_cloudy_night"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_cloudy_night_land.png"
+[[drawable]]
+key = "aw_land_rain_day"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_rain_day_land.png"
+[[drawable]]
+key = "aw_land_rain_night"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_rain_night_land.png"
+[[drawable]]
+key = "aw_land_snow_day"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_snow_day_land.png"
+[[drawable]]
+key = "aw_land_snow_night"
+src = "decoded/AccuweatherWidget/res/drawable-*/weather_bg_snow_night_land.png"
+[[drawable]]
+key = "aw_wx_01"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_01.png"
+[[drawable]]
+key = "aw_wx_02"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_02.png"
+[[drawable]]
+key = "aw_wx_03"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_03.png"
+[[drawable]]
+key = "aw_wx_04"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_04.png"
+[[drawable]]
+key = "aw_wx_05"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_05.png"
+[[drawable]]
+key = "aw_wx_06"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_06.png"
+[[drawable]]
+key = "aw_wx_07"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_07.png"
+[[drawable]]
+key = "aw_wx_08"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_08.png"
+[[drawable]]
+key = "aw_wx_10"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_10.png"
+[[drawable]]
+key = "aw_wx_11"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_11.png"
+[[drawable]]
+key = "aw_wx_12"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_12.png"
+[[drawable]]
+key = "aw_wx_13"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_13.png"
+[[drawable]]
+key = "aw_wx_14"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_14.png"
+[[drawable]]
+key = "aw_wx_18"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_18.png"
+[[drawable]]
+key = "aw_wx_19"
+src = "decoded/AccuweatherWidget_Main/res/drawable-*/easy_main_weather_ic_19.png"
+
+# ---------------------------------------------------------------- Wetter-Uhr: Originalteile (widget_main.xml)
+
+[[drawable]]
+key = "aw_emboss_day"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/weather_widget_emboss_day.png"
+
+[[drawable]]
+key = "aw_emboss_night"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/weather_widget_emboss_night.png"
+
+[[drawable]]
+key = "aw_mask"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/widget_masking_bg_jb.9.png"
+
+[[drawable]]
+key = "aw_shadow"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/widget_bg_shadow.9.png"
+
+[[drawable]]
+key = "aw_logo"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/accuweather_logo.png"
+
+[[drawable]]
+key = "aw_deg"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/temparature_icon.png"
+
+[[drawable]]
+key = "aw_unit_c"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/temparature_c.png"
+
+[[drawable]]
+key = "aw_unit_f"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/temparature_f.png"
+
+[[drawable]]
+key = "aw_refresh_btn"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/refresh.png"
+
+[[drawable]]
+key = "aw_refresh_pressed"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/widget_btn_refresh_pressed.9.png"
+
+[[drawable]]
+key = "aw_fx_rain_day"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/weather_rain_day.png"
+
+[[drawable]]
+key = "aw_fx_rain_night"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/weather_rain_night.png"
+
+[[drawable]]
+key = "aw_fx_snow_day"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/weather_snow_day.png"
+
+[[drawable]]
+key = "aw_fx_snow_night"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/weather_snow_night.png"
+
+[[drawable]]
+key = "aw_location"
+src = "decoded/AccuweatherWidget/res/drawable-sw359dp-xhdpi-v13/widget_hero_ic_current_location_small.png"
+
+[[drawable]]
+key = "aw_fc_01_02"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_01_02.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_03_04_05"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_03_04_05.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_06_07_08"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_06_07_08.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_11"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_11.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_12_13_39_40"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_12_13_39_40.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_14"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_14.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_15_41_42"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_15_41_42.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_16_17"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_16_17.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_18"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_18.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_19_43"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_19_43.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_20_21"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_20_21.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_22_23_44"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_22_23_44.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_24_25_26"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_24_25_26.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_29"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_29.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_30"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_30.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_31"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_31.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_32"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_32.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_33"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_33.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_34_35_36_37"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_34_35_36_37.png"
+density = "mdpi"
+
+[[drawable]]
+key = "aw_fc_38"
+src = "decoded/AccuweatherWidget/res/drawable/weather_forecast_38.png"
+density = "mdpi"
+
+
+# ---------------------------------------------------------------- Statusleiste (SystemUI, framework-res)
+
+[[drawable]]
+key = "sb_signal_0"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_0.png"
+
+[[drawable]]
+key = "sb_signal_1"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_1.png"
+
+[[drawable]]
+key = "sb_signal_2"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_2.png"
+
+[[drawable]]
+key = "sb_signal_3"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_3.png"
+
+[[drawable]]
+key = "sb_signal_4"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_4.png"
+
+[[drawable]]
+key = "sb_signal_null"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_null.png"
+
+[[drawable]]
+key = "sb_airplane"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_flightmode.png"
+
+[[drawable]]
+key = "sb_no_sim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_no_sim.png"
+
+[[drawable]]
+key = "sb_act_in"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_in.png"
+
+[[drawable]]
+key = "sb_act_out"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_out.png"
+
+[[drawable]]
+key = "sb_act_inout"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_inout.png"
+
+[[drawable]]
+key = "sb_act_none"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_signal_no_inout.png"
+
+[[drawable]]
+key = "sb_data_g"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_g.png"
+
+[[drawable]]
+key = "sb_data_e"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_e.png"
+
+[[drawable]]
+key = "sb_data_3g"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_3g.png"
+
+[[drawable]]
+key = "sb_data_h"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_h.png"
+
+[[drawable]]
+key = "sb_data_h_plus"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_h_plus.png"
+
+[[drawable]]
+key = "sb_data_4g"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_4g.png"
+
+[[drawable]]
+key = "sb_data_lte"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_lte.png"
+
+[[drawable]]
+key = "sb_wifi_null"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_wifi_signal_null.png"
+
+[[drawable]]
+key = "sb_alarm"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_alarm.png"
+
+[[drawable]]
+key = "sb_vibrate"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_ringer_vibrate.png"
+
+[[drawable]]
+key = "sb_silent"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_ringer_silent.png"
+
+[[drawable]]
+key = "sb_bluetooth"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_bluetooth.png"
+
+[[drawable]]
+key = "sb_bluetooth_connected"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_bluetooth_connected.png"
+
+[[drawable]]
+key = "sb_sync"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_sync.png"
+
+[[drawable]]
+key = "sb_wifi_0"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_wifi_signal_0.png"
+
+[[drawable]]
+key = "sb_wifi_1"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_wifi_signal_1.png"
+
+[[drawable]]
+key = "sb_wifi_2"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_wifi_signal_2.png"
+
+[[drawable]]
+key = "sb_wifi_3"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_wifi_signal_3.png"
+
+[[drawable]]
+key = "sb_wifi_4"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_wifi_signal_4.png"
+
+[[drawable]]
+key = "sb_more"
+src = "decoded/SystemUI/res/drawable-xhdpi*/stat_notify_more.png"
+
+# TouchWiz-Akku (SystemUI BatteryController: tw_stat_sys_battery / _charge / _not_charge)
+[[drawable]]
+key = "sb_batt_4"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_4.png"
+
+[[drawable]]
+key = "sb_batt_charge_4"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_charge_4.png"
+
+[[drawable]]
+key = "sb_batt_nc_4"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_not_charge_4.png"
+
+[[drawable]]
+key = "sb_batt_10"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_10.png"
+
+[[drawable]]
+key = "sb_batt_charge_10"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_charge_10.png"
+
+[[drawable]]
+key = "sb_batt_nc_10"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_not_charge_10.png"
+
+[[drawable]]
+key = "sb_batt_20"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_20.png"
+
+[[drawable]]
+key = "sb_batt_charge_20"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_charge_20.png"
+
+[[drawable]]
+key = "sb_batt_nc_20"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_not_charge_20.png"
+
+[[drawable]]
+key = "sb_batt_34"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_34.png"
+
+[[drawable]]
+key = "sb_batt_charge_34"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_charge_34.png"
+
+[[drawable]]
+key = "sb_batt_nc_34"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_not_charge_34.png"
+
+[[drawable]]
+key = "sb_batt_49"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_49.png"
+
+[[drawable]]
+key = "sb_batt_charge_49"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_charge_49.png"
+
+[[drawable]]
+key = "sb_batt_nc_49"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_not_charge_49.png"
+
+[[drawable]]
+key = "sb_batt_64"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_64.png"
+
+[[drawable]]
+key = "sb_batt_charge_64"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_charge_64.png"
+
+[[drawable]]
+key = "sb_batt_nc_64"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_not_charge_64.png"
+
+[[drawable]]
+key = "sb_batt_79"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_79.png"
+
+[[drawable]]
+key = "sb_batt_charge_79"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_charge_79.png"
+
+[[drawable]]
+key = "sb_batt_nc_79"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_not_charge_79.png"
+
+[[drawable]]
+key = "sb_batt_94"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_94.png"
+
+[[drawable]]
+key = "sb_batt_charge_94"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_charge_94.png"
+
+[[drawable]]
+key = "sb_batt_nc_94"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_not_charge_94.png"
+
+[[drawable]]
+key = "sb_batt_100"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_100.png"
+
+[[drawable]]
+key = "sb_batt_charge_100"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_charge_100.png"
+
+[[drawable]]
+key = "sb_batt_nc_100"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_stat_sys_battery_not_charge_100.png"
+
+# ---------------------------------------------------------------- Bearbeitete Statusleisten-Symbole (4G+, 5G, 5G+)
+# Grundlage: S3-Symbol „4G“ (40x36 px, Ziffer x 8..19, „G“ x 20..32, Zeilen 2..15) und „+“ aus „H+“.
+[[edit]]
+key = "sb_data_5g"
+base = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_4g.png"
+[[edit.op]]
+kind = "clear"
+rect = [6, 0, 20, 18]
+[[edit.op]]
+kind = "text"
+text = "5"
+font = "system/fonts/Roboto-Bold.ttf"
+rect = [8, 2, 20, 16]
+
+[[edit]]
+key = "sb_data_4g_plus"
+size = [40, 36]
+[[edit.op]]
+kind = "copy"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_4g.png"
+rect = [8, 0, 33, 18]
+to = [1, 0]
+[[edit.op]]
+kind = "copy"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_h_plus.png"
+rect = [22, 0, 32, 18]
+to = [28, 0]
+
+[[edit]]
+key = "sb_data_5g_plus"
+size = [40, 36]
+[[edit.op]]
+kind = "copy"
+src = "@sb_data_5g"
+rect = [8, 0, 33, 18]
+to = [1, 0]
+[[edit.op]]
+kind = "copy"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/stat_sys_data_connected_h_plus.png"
+rect = [22, 0, 32, 18]
+to = [28, 0]
+
+# Windy Weather (WeatherWall): originale Texturen, privat und git-ignoriert.
+[[drawable]]
+key = "ww_sky_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/sky_01.jpg"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_sky_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/sky_02.jpg"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_sky_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/sky_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_sky_04"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/sky_04.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_land_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_land_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_land_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_land_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_land_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_land_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_land_04"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_land_04.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_land_05"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_land_05.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_land_06"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_land_06.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_land_07"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_land_07.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_land_08"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_land_08.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_land_09"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_land_09.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_lawn_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_lawn_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_lawn_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_lawn_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_lawn_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_lawn_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_lawn_04"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_lawn_04.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_lawn_05"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_lawn_05.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_sun_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_sun_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_sun_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_sun_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_sun_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_sun_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_sun_04"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_sun_04.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_windmill_center_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_windmill_center_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_windmill_pillar_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_windmill_pillar_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_windmill_pillar_flip_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_windmill_pillar_flip_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_windmill_pillar_blur2_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_windmill_pillar_blur2_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_windmill_pillar_flip_blur2_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_windmill_pillar_flip_blur2_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_windmill_wing"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_windmill_wing.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_a_windmill_wing_blur2"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/a_windmill_wing_blur2.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_cloud_a_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/cloud_a_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_cloud_a_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/cloud_a_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_cloud_a_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/cloud_a_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_cloud_b_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/cloud_b_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_cloud_b_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/cloud_b_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_cloud_b_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/cloud_b_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_moon_00"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/moon_00.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_moon_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/moon_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_moon_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/moon_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_moon_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/moon_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_moon_04"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/moon_04.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_moon_05"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/moon_05.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_moon_06"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/moon_06.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_moon_07"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/moon_07.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_d_sky_stars"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/d_sky_stars.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_nightcover_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/nightcover_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_fog_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/fog_01.jpg"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_fog_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/fog_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_e_frost"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/e_frost.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_c_rain_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/c_rain_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_c_rain_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/c_rain_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_c_rain_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/c_rain_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_e_snow_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/e_snow_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_e_snow_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/e_snow_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_e_snow_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/e_snow_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_e_snow_04"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/e_snow_04.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_g_lightning_01"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/g_lightning_01.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_g_lightning_02"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/g_lightning_02.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_g_lightning_03"
+src = "decoded/WeatherWall/res/drawable-sw359dp-xhdpi-v13/g_lightning_03.png"
+density = "nodpi"
+
+[[drawable]]
+key = "ww_preview"
+src = "decoded/WeatherWall/res/drawable/icon_windmill.png"
+density = "nodpi"
+
+# ---------------------------------------------------------------- Hintergrundbilder
+# Reihenfolge = Anzeige im Auswahldialog; der erste ist der S3-Standard-Starthintergrund.
+[[wallpaper]]
+key = "s3_default"
+label = "Wasser (S3-Standard)"
+apk = "system/framework/framework-res.apk"
+entry = "res/drawable-sw360dp-xhdpi/default_wallpaper.png"
+[[wallpaper]]
+key = "s3_home_1"
+label = "Pusteblume"
+src = "decoded/SecWallpaperChooser/res/drawable-xhdpi-v4/hd_01.jpg"
+[[wallpaper]]
+key = "s3_home_2"
+label = "Wasser hell"
+src = "decoded/SecWallpaperChooser/res/drawable-xhdpi-v4/hd_02.jpg"
+[[wallpaper]]
+key = "s3_home_3"
+label = "Tautropfen"
+src = "decoded/SecWallpaperChooser/res/drawable-xhdpi-v4/hd_03.jpg"
+[[wallpaper]]
+key = "s3_home_4"
+label = "Iris"
+src = "decoded/SecWallpaperChooser/res/drawable-xhdpi-v4/hd_04.jpg"
+[[wallpaper]]
+key = "s3_home_5"
+label = "Gerbera"
+src = "decoded/SecWallpaperChooser/res/drawable-xhdpi-v4/hd_05.jpg"
+[[wallpaper]]
+key = "s3_lock"
+label = "Pusteblume (Sperrbildschirm)"
+apk = "system/framework/framework-res.apk"
+entry = "res/drawable-sw360dp-xhdpi/keyguard_default_wallpaper.jpg"
+
+# ---------------------------------------------------------------- Schriften (Roboto, Apache-2.0)
+[[font]]
+key = "roboto_regular"
+src = "system/fonts/Roboto-Regular.ttf"
+[[font]]
+key = "roboto_light"
+src = "system/fonts/Roboto-Light.ttf"
+[[font]]
+key = "roboto_bold"
+src = "system/fonts/Roboto-Bold.ttf"
+
+# ---------------------------------------------------------------- Symbolzuordnung
+[map.packages]
+"com.android.dialer" = "phone"
+"com.google.android.dialer" = "phone"
+"org.fossify.phone" = "phone"
+"com.android.contacts" = "contacts"
+"com.google.android.contacts" = "contacts"
+"org.fossify.contacts" = "contacts"
+"com.android.messaging" = "messaging"
+"com.google.android.apps.messaging" = "messaging"
+"org.fossify.messages" = "messaging"
+"app.vanadium.browser" = "internet"
+"app.grapheneos.camera" = "camera"
+"com.android.camera2" = "camera"
+"com.android.settings" = "settings"
+"com.android.deskclock" = "clock"
+"com.google.android.deskclock" = "clock"
+"org.fossify.clock" = "clock"
+"com.android.documentsui" = "myfiles"
+"com.google.android.documentsui" = "myfiles"
+"org.fossify.filemanager" = "myfiles"
+"com.android.calculator2" = "calculator"
+"com.google.android.calculator" = "calculator"
+"com.android.calendar" = "calendar"
+"com.google.android.calendar" = "calendar"
+"org.fossify.calendar" = "calendar"
+"com.android.gallery3d" = "gallery"
+"org.fossify.gallery" = "gallery"
+"com.android.email" = "email"
+"com.android.soundrecorder" = "voicerecorder"
+"org.fossify.voicerecorder" = "voicerecorder"
+"org.fossify.notes" = "memo"
+"org.fossify.musicplayer" = "music"
+"com.android.providers.downloads.ui" = "downloads"
+"com.android.stk" = "simtoolkit"
+"app.grapheneos.apps" = "samsungapps"
+"app.grapheneos.info" = "help"
+"com.android.vending" = "playstore"
+"com.android.chrome" = "chrome"
+"com.google.android.gm" = "gmail"
+"com.google.android.youtube" = "youtube"
+"com.google.android.apps.maps" = "maps"
+"com.google.android.apps.docs" = "drive"
+"com.google.android.talk" = "hangouts"
+"com.google.android.googlequicksearchbox" = "google"
+"com.google.android.apps.books" = "playbooks"
+"com.google.android.play.games" = "playgames"
+"com.google.android.apps.magazines" = "playkiosk"
+"com.google.android.videos" = "playvideos"
+"com.dropbox.android" = "dropbox"
+
+[map.roles]
+dialer = "phone"
+sms = "messaging"
+browser = "internet"
+camera = "camera"
+gallery = "gallery"
+contacts = "contacts"
+email = "email"
+music = "music"
+maps = "maps"
+calendar = "calendar"
+calculator = "calculator"
+files = "myfiles"
+clock = "clock"
+
+[map.labels]
+"Telefon" = "phone"
+"Phone" = "phone"
+"Kontakte" = "contacts"
+"Contacts" = "contacts"
+"Nachrichten" = "messaging"
+"Messaging" = "messaging"
+"SMS/MMS" = "messaging"
+"Internet" = "internet"
+"Kamera" = "camera"
+"Camera" = "camera"
+"Galerie" = "gallery"
+"Gallery" = "gallery"
+"Uhr" = "clock"
+"Clock" = "clock"
+"Rechner" = "calculator"
+"Calculator" = "calculator"
+"Kalender" = "calendar"
+"Calendar" = "calendar"
+"Einstellungen" = "settings"
+"Settings" = "settings"
+"Dateien" = "myfiles"
+"Files" = "myfiles"
+"Eigene Dateien" = "myfiles"
+"Downloads" = "downloads"
+"E-Mail" = "email"
+"Email" = "email"
+"Musik" = "music"
+"Music" = "music"
+"Video" = "video"
+"Videos" = "video"
+"Diktiergerät" = "voicerecorder"
+"Recorder" = "voicerecorder"
+"Sprachrekorder" = "voicerecorder"
+"Radio" = "fmradio"
+"UKW-Radio" = "fmradio"
+"Notizen" = "memo"
+"Memo" = "memo"
+"App Store" = "samsungapps"
+"Hilfe" = "help"
+
+# ------------------------------------------- S3-Benachrichtigungsfeld (SystemUI 4.3)
+[[drawable]]
+key = "qp_btn_settings"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/ic_notify_settings_normal.png"
+[[drawable]]
+key = "qp_btn_quicksettings"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/ic_notify_quicksettings_normal.png"
+[[drawable]]
+key = "qp_btn_edit"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/ic_notify_edit_normal.png"
+[[drawable]]
+key = "qp_header_divider"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_plnm_setting_dv.png"
+[[drawable]]
+key = "qp_button_bg_normal"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_quick_setting_button_bg_normal.9.png"
+[[drawable]]
+key = "qp_button_bg_pressed"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_quick_setting_button_bg_pressed.9.png"
+[[drawable]]
+key = "qp_led_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_on.9.png"
+[[drawable]]
+key = "qp_led_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_off.9.png"
+[[drawable]]
+key = "qp_led_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_dim.9.png"
+[[drawable]]
+key = "qp_brightness_auto_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/ic_qs_brightness_auto_off.png"
+[[drawable]]
+key = "qp_brightness_auto_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/ic_qs_brightness_auto_on.png"
+[[drawable]]
+key = "qp_clear_normal"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/quick_panel_clearbtn_normal.9.png"
+[[drawable]]
+key = "qp_clear_pressed"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/quick_panel_clearbtn_press.9.png"
+[[drawable]]
+key = "qp_close_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/status_bar_close_off.png"
+[[drawable]]
+key = "qp_close_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/status_bar_close_on.png"
+[[drawable]]
+key = "qp_carrier_tile"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/status_bar_bg_tile.png"
+[[drawable]]
+key = "qp_focus"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_list_focused_holo_dark.9.png"
+[[drawable]]
+key = "qp_check_on"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_btn_check_on_holo_dark.png"
+[[drawable]]
+key = "qp_check_off"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_btn_check_off_holo_dark.png"
+[[drawable]]
+key = "qp_check_on_pressed"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_btn_check_on_pressed_holo_dark.png"
+[[drawable]]
+key = "qp_check_off_pressed"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_btn_check_off_pressed_holo_dark.png"
+[[drawable]]
+key = "qp_progress_bg"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_progress_bg_holo_dark.9.png"
+[[drawable]]
+key = "qp_progress_primary"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_progress_primary_holo_dark.9.png"
+[[drawable]]
+key = "qp_thumb"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_scrubber_control_holo.png"
+[[drawable]]
+key = "qp_thumb_pressed"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_scrubber_control_pressed_holo.png"
+[[drawable]]
+key = "qp_ic_wifi_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_wifi_on.png"
+[[drawable]]
+key = "qp_ic_wifi_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_wifi_off.png"
+[[drawable]]
+key = "qp_ic_wifi_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_wifi_dim.png"
+[[drawable]]
+key = "qp_ic_gps_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_gps_on.png"
+[[drawable]]
+key = "qp_ic_gps_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_gps_off.png"
+[[drawable]]
+key = "qp_ic_gps_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_gps_dim.png"
+[[drawable]]
+key = "qp_ic_bluetooth_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_bluetooth_on.png"
+[[drawable]]
+key = "qp_ic_bluetooth_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_bluetooth_off.png"
+[[drawable]]
+key = "qp_ic_bluetooth_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_bluetooth_dim.png"
+[[drawable]]
+key = "qp_ic_data_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_data_connection_on.png"
+[[drawable]]
+key = "qp_ic_data_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_data_connection_off.png"
+[[drawable]]
+key = "qp_ic_data_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_data_connection_dim.png"
+[[drawable]]
+key = "qp_ic_dormant_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_dormant_mode_on.png"
+[[drawable]]
+key = "qp_ic_dormant_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_dormant_mode_off.png"
+[[drawable]]
+key = "qp_ic_dormant_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_dormant_mode_dim.png"
+[[drawable]]
+key = "qp_ic_powersave_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_powersave_on.png"
+[[drawable]]
+key = "qp_ic_powersave_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_powersave_off.png"
+[[drawable]]
+key = "qp_ic_powersave_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_powersave_dim.png"
+[[drawable]]
+key = "qp_ic_multiwindow_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_multiwindow_on.png"
+[[drawable]]
+key = "qp_ic_multiwindow_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_multiwindow_off.png"
+[[drawable]]
+key = "qp_ic_multiwindow_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_multiwindow_dim.png"
+[[drawable]]
+key = "qp_ic_cast_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_allshre_cast_on.png"
+[[drawable]]
+key = "qp_ic_cast_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_allshre_cast_off.png"
+[[drawable]]
+key = "qp_ic_cast_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_allshre_cast_dim.png"
+[[drawable]]
+key = "qp_ic_hotspot_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_wifihotspot_on.png"
+[[drawable]]
+key = "qp_ic_hotspot_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_wifihotspot_off.png"
+[[drawable]]
+key = "qp_ic_hotspot_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_wifihotspot_dim.png"
+[[drawable]]
+key = "qp_ic_sbeam_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_sbeam_on.png"
+[[drawable]]
+key = "qp_ic_sbeam_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_sbeam_off.png"
+[[drawable]]
+key = "qp_ic_sbeam_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_sbeam_dim.png"
+[[drawable]]
+key = "qp_ic_nfc_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_nfcc_on.png"
+[[drawable]]
+key = "qp_ic_nfc_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_nfcc_off.png"
+[[drawable]]
+key = "qp_ic_nfc_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_nfcc_dim.png"
+[[drawable]]
+key = "qp_ic_driving_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_driving_on.png"
+[[drawable]]
+key = "qp_ic_driving_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_driving_off.png"
+[[drawable]]
+key = "qp_ic_driving_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_driving_dim.png"
+[[drawable]]
+key = "qp_ic_smartstay_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_smartstay_on.png"
+[[drawable]]
+key = "qp_ic_smartstay_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_smartstay_off.png"
+[[drawable]]
+key = "qp_ic_smartstay_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_smartstay_dim.png"
+[[drawable]]
+key = "qp_ic_sync_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_sync_on.png"
+[[drawable]]
+key = "qp_ic_sync_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_sync_off.png"
+[[drawable]]
+key = "qp_ic_sync_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_sync_dim.png"
+[[drawable]]
+key = "qp_ic_airplane_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_airplane_on.png"
+[[drawable]]
+key = "qp_ic_airplane_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_airplane_off.png"
+[[drawable]]
+key = "qp_ic_airplane_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_airplane_dim.png"
+[[drawable]]
+key = "qp_ic_reading_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_reading_mode_on.png"
+[[drawable]]
+key = "qp_ic_reading_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_reading_mode_off.png"
+[[drawable]]
+key = "qp_ic_reading_dim"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_reading_mode_dim.png"
+[[drawable]]
+key = "qp_ic_rotation_on"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_rotation_on.png"
+[[drawable]]
+key = "qp_ic_rotation_off"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_rotation_off.png"
+[[drawable]]
+key = "qp_ic_sound"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_silent_off.png"
+[[drawable]]
+key = "qp_ic_vibrate"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_silent_mode_on_on.png"
+[[drawable]]
+key = "qp_ic_mute"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/tw_quick_panel_icon_silent_on.png"
+[[drawable]]
+key = "qp_btn_open"
+src = "decoded/SystemUI/res/drawable-xhdpi-v4/ic_notify_open_normal.png"
+[[drawable]]
+key = "qe_panel_bg"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/setting_panel_bg.9.png"
+[[drawable]]
+key = "qe_panel_bg_dim"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/setting_panel_bg_dim.9.png"
+[[drawable]]
+key = "qe_panel_bg_drag"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/setting_panel_bg_drag.9.png"
+[[drawable]]
+key = "qe_panel_bg_line"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/setting_panel_bg_line.9.png"
+[[drawable]]
+key = "qe_panel_bar"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/setting_panel_bar.png"
+[[drawable]]
+key = "qe_section"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_list_section_divider_holo_dark.9.png"
+[[drawable]]
+key = "qe_ab_bg"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_ab_transparent_dark_holo.9.png"
+[[drawable]]
+key = "qe_ab_back"
+src = "decoded/framework-res/res/drawable-xhdpi-v4/tw_ic_ab_back_holo_dark.png"
+[[drawable]]
+key = "qe_settings_icon"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/ic_launcher_settings.png"
+[[drawable]]
+key = "qe_ic_wifi"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_wifi.png"
+[[drawable]]
+key = "qe_ic_gps"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_gps.png"
+[[drawable]]
+key = "qe_ic_sound"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_sound.png"
+[[drawable]]
+key = "qe_ic_rotation"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_screen_rotation.png"
+[[drawable]]
+key = "qe_ic_bluetooth"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_bluetooth.png"
+[[drawable]]
+key = "qe_ic_reading"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_e_reading.png"
+[[drawable]]
+key = "qe_ic_data"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_mobile_data.png"
+[[drawable]]
+key = "qe_ic_dormant"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_blocking_mode.png"
+[[drawable]]
+key = "qe_ic_powersave"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_powersaving.png"
+[[drawable]]
+key = "qe_ic_multiwindow"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_multiwindows.png"
+[[drawable]]
+key = "qe_ic_cast"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_mobile_allshare_cast.png"
+[[drawable]]
+key = "qe_ic_hotspot"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_wifihotspot.png"
+[[drawable]]
+key = "qe_ic_sbeam"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_sbeam.png"
+[[drawable]]
+key = "qe_ic_nfc"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_nfc.png"
+[[drawable]]
+key = "qe_ic_driving"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_driving.png"
+[[drawable]]
+key = "qe_ic_smartstay"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_smartstay.png"
+[[drawable]]
+key = "qe_ic_sync"
+src = "decoded/SecSettings/res/drawable-xhdpi-v4/notification_panel_sync.png"

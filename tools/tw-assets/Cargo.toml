@@ -1,0 +1,17 @@
+[package]
+name = "tw-assets"
+version = "0.1.0"
+edition = "2021"
+description = "Extrahiert S3-TouchWiz-Grafiken aus der entpackten Firmware in das Android-Projekt"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+ab_glyph = "0.2"
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,40 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <permission android:name="de.oxa.touchwiz.clock.permission.INTERNAL_CHANGED" android:protectionLevel="signature" />
+    <uses-permission android:name="de.oxa.touchwiz.clock.permission.INTERNAL_CHANGED" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="de.oxa.touchwiz.permission.READ_WEATHER" />
+    <queries>
+        <provider android:authorities="de.oxa.touchwiz.launcher.weather" />
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+        <intent><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent>
+    </queries>
+    <application android:theme="@style/ClockTheme" android:label="S3 Uhr" android:icon="@drawable/cp_icon"
+        android:allowBackup="false" android:supportsRtl="true">
+        <activity android:name=".ClockActivity" android:exported="true" android:launchMode="singleTask" android:configChanges="keyboardHidden|orientation|screenSize">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+            <intent-filter><action android:name="android.intent.action.SHOW_ALARMS" /><action android:name="android.intent.action.SHOW_TIMERS" /><category android:name="android.intent.category.DEFAULT" /></intent-filter>
+        </activity>
+        <activity android:name=".ClockRingActivity" android:exported="false" android:directBootAware="true" android:excludeFromRecents="true" android:showWhenLocked="true" android:turnScreenOn="true" />
+        <receiver android:name=".AlarmReceiver" android:exported="false" android:directBootAware="true" />
+        <receiver android:name=".RescheduleReceiver" android:exported="false" android:directBootAware="true">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+                <action android:name="android.intent.action.TIMEZONE_OFFSET_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <service android:name=".ClockRingService" android:exported="false" android:directBootAware="true" android:foregroundServiceType="mediaPlayback" />
+    </application>
+</manifest>

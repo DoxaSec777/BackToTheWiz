@@ -1,0 +1,21 @@
+[package]
+name = "twcore"
+version = "0.2.0"
+edition = "2021"
+description = "Rust core of the S3 TouchWiz launcher: device profile, workspace model, icon map, icon shadow"
+license = "MIT"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = { version = "0.21.1", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "unwind"

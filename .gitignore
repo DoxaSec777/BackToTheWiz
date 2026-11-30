@@ -1,0 +1,15 @@
+firmware-work/
+launcher/.gradle/
+launcher/app/build/
+launcher/clock/build/
+launcher/clock/src/tw/
+launcher/build/
+launcher/local.properties
+core/twcore/target/
+*.apk
+launcher/app/src/tw/
+tools/tw-assets/target/
+launcher/app/src/main/java/de/oxa/touchwiz/theme/TwAssets.kt
+# Lokale Gerätesicherungen, Screenshots und Testprotokolle nicht neu einchecken.
+/backup/
+launcher/toggles/build/

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Nur Apps mit derselben Signatur (TouchWiz-Launcher) dürfen schalten -->
+    <permission android:name="de.oxa.touchwiz.permission.TOGGLE" android:protectionLevel="signature" />
+
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+
+    <application android:label="TouchWiz-Schalter" android:hasCode="true" android:allowBackup="false">
+        <provider
+            android:name=".ToggleProvider"
+            android:authorities="de.oxa.touchwiz.toggles"
+            android:exported="true"
+            android:permission="de.oxa.touchwiz.permission.TOGGLE" />
+    </application>
+</manifest>
